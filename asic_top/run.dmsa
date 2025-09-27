@@ -1,0 +1,5 @@
+mkdir -p work
+cd work
+rm -rf func*
+rm -rf slave*
+pt_shell -mul -f ../script/sta_dmsa.tcl | tee -i pt_dmsa.`date "+%m_%d_%H_%M"`.log
