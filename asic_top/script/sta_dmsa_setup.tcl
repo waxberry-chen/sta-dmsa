@@ -15,7 +15,7 @@ set DESIGN_NAME          [file tail $WORK_DIR]
 set DMSA_ScriptDir       $WORK_DIR/script
 set DMSA_ReportDir       $WORK_DIR/dmsa/report
 set DMSA_OutputDir       $WORK_DIR/dmsa/output
-set ENV_DIR              ${WORK_DIR}/../../scr/env
+set ENV_DIR              ${WORK_DIR}/../scr/env
 set INPUT_DIR            [file normalize "${WORK_DIR}/../../input"]
 set OUTPUT_DIR           [file normalize "${WORK_DIR}/../../output"]
 
@@ -79,14 +79,14 @@ set timing_report_unconstrained_paths true
 #####################
 # ---------------- Will Be Parsed and Passed to sta.tcl ---------------- #
 # 3 Parameters: sce_mode sce_corner view
-# set DMSAScenario "
-# func.tt_0p9v_25c.all \
-# func.ss_0p81v_125c.setup \
-# func.ff_v0p99_0c.hold \
-# "
 set DMSAScenario "
+func.tt_0p9v_25c.all \
 func.ss_0p81v_125c.setup \
+func.ff_v0p99_0c.hold \
 "
+# set DMSAScenario "
+# func.ss_0p81v_125c.setup \
+# "
 #func_rcmax_v0p99_125c \
 #func_cmin_v1p21_-40c \
 #func_cmax_v0p99_125c \

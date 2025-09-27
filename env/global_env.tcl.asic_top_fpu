@@ -1,0 +1,241 @@
+
+## ------------------------------
+## Configuration
+## ------------------------------
+
+##
+set DESIGN_NAME "asic_top"
+
+##
+set MODE "func"
+
+##
+set CORNER " tt_0p9v_25c ss_0p81v_125c ff_v0p99_0c"
+
+##
+set STD_PATTERN "scc018ug"
+
+##
+set MACRO_PATTERN ""
+
+##
+set BLOCK_PATTERN ""
+
+#----------------------------------------
+#----------------------------------------
+## Library
+#----------------------------------------
+
+## TARGET LIBRARY LIB
+set TARGET_LIB_FILES(tt_0p9v_25c)                         "scc018ug_hd_rvt_tt_0p9v_25c_ccs.lib"
+set TARGET_LIB_FILES(ss_0p81v_125c)                       "scc018ug_hd_rvt_ss_0p81v_125c_ccs.lib"
+set TARGET_LIB_FILES(ff_v0p99_0c)                         "scc018ug_hd_rvt_ff_v0p99_0c_ccs.lib"
+
+## TARGET LIBRARY DB
+set TARGET_DB_FILES(tt_0p9v_25c)                          "tcbn28hpcplusbwp12t35p140hvttt0p9v25c_ccs.db tcbn28hpcplusbwp12t35p140tt0p9v25c_ccs.db tcbn28hpcplusbwp12t35p140ulvttt0p9v25c_ccs.db"
+#set TARGET_DB_FILES(ss_0p81v_125c)                        " tcbn28hpcplusbwp12t35p140hvtssg0p81v125c_ccs.db  tcbn28hpcplusbwp12t35p140ulvtssg0p81v125c_ccs.db tcbn28hpcplusbwp12t35p140ssg0p81v125c_ccs.db     "
+set TARGET_DB_FILES(ss_0p81v_125c)                        " tcbn28hpcplusbwp12t35p140ssg0p81v125c_ccs.db  tcbn28hpcplusbwp12t35p140ulvtssg0p81v125c_ccs.db tcbn28hpcplusbwp12t35p140hvtssg0p81v125c_ccs.db "
+
+set TARGET_DB_FILES(ff_v0p99_0c)                          "tcbn28hpcplusbwp12t35p140ffg0p99v0c_ccs.db tcbn28hpcplusbwp12t35p140hvtffg0p99v0c_ccs.db tcbn28hpcplusbwp12t35p140ulvtffg0p99v0c_ccs.db"
+
+## LIBRARY NAME
+set LIB_NAME(tt_0p9v_25c)                                 "tcbn28hpcplusbwp12t35p140tt0p9v25c_ccs"
+set LIB_NAME(ss_0p81v_125c)                               "tcbn28hpcplusbwp12t35p140ssg0p81v125c_ccs"
+set LIB_NAME(ff_v0p99_0c)                                 "tcbn28hpcplusbwp12t35p140ffg0p99v0c_ccs"
+
+## OPERATING CONDITION
+set OP_COND(tt_0p9v_25c)                                    "tt0p9v25c"
+set OP_COND(ss_0p81v_125c)                                  "ssg0p81v125c"
+set OP_COND(ff_v0p99_0c)                                  "ffg0p99v0c"
+
+## MACRO LIBRARY LIB
+set MACRO_LIB_FILES(tt_0p9v_25c)                            ""
+set MACRO_LIB_FILES(ss_0p81v_125c)                          ""
+set MACRO_LIB_FILES(ff_v0p99_0c)                          ""
+
+## MACRO LIBRARY DB
+#
+set MACRO_DB_FILES(tt_0p9v_25c)                             [list \
+TRNG.db \
+tphn28hpcpgv18tt0p9v1p8v25c.db TCITSMCN28HPCPGPMPLLA1_TT.db \
+TS1N28HPCPHVTB8192X32M4SW_tt0p9v25c.db        ts1n28hpcpuhdhvtb64x64m2s_170a_tt0p9v25c.db  tsdn28hpcpa1024x64m4m_130a_tt0p9v25c.db \
+ts1n28hpcpuhdhvtb256x64m2s_170a_tt0p9v25c.db  TSDN28HPCPA1024X48M4F_tt0p9v25c.db           TSDN28HPCPA2048X32M8F_tt0p9v25c.db \
+]
+set MACRO_DB_FILES(ss_0p81v_125c)                           [list \
+TRNG.db \
+tphn28hpcpgv18ssg0p81v1p62v125c.db TCITSMCN28HPCPGPMPLLA1_SS.db \
+TS1N28HPCPHVTB8192X32M4SW_ssg0p81v125c.db        ts1n28hpcpuhdhvtb64x64m2s_170a_ssg0p81v125c.db  tsdn28hpcpa1024x64m4m_130a_ssg0p81v125c.db \
+ts1n28hpcpuhdhvtb256x64m2s_170a_ssg0p81v125c.db  TSDN28HPCPA1024X48M4F_ssg0p81v125c.db           TSDN28HPCPA2048X32M8F_ssg0p81v125c.db \
+]
+
+set MACRO_DB_FILES(ff_v0p99_0c)                           [list \
+TRNG.db \
+tphn28hpcpgv18ffg0p99v1p98v0c.db TCITSMCN28HPCPGPMPLLA1_FFY.db \
+TS1N28HPCPHVTB8192X32M4SW_ffg0p99v0c.db        ts1n28hpcpuhdhvtb64x64m2s_170a_ffg0p99v0c.db  tsdn28hpcpa1024x64m4m_130a_ffg0p99v0c.db \
+ts1n28hpcpuhdhvtb256x64m2s_170a_ffg0p99v0c.db  TSDN28HPCPA1024X48M4F_ffg0p99v0c.db           TSDN28HPCPA2048X32M8F_ffg0p99v0c.db \
+]
+
+## BLOCK LIBRARY LIB
+set BLOCK_LIB_FILES(tt_0p9v_25c)                            ""
+set BLOCK_LIB_FILES(ss_0p81v_125c)                          ""
+set BLOCK_LIB_FILES(ff_v0p99_0c)                          ""
+
+## BLOCK LIBRARY DB
+set BLOCK_DB_FILES(tt_0p9v_25c)                             ""
+set BLOCK_DB_FILES(ss_0p81v_125c)                           ""
+set BLOCK_DB_FILES(ff_v0p99_0c)                           ""
+set ADDITIONAL_SEARCH_PATH                                  ""
+#----------------------------------------
+
+
+## ------------------------------
+## TECH FILE:S
+## ------------------------------
+
+set MW_TECH_FILE              "${INPUT_DIR}/tech/synopsys/scc018u_hd_6m_1tma1.tf"
+set ANTENNA_RULE_FILE         "${INPUT_DIR}/tech/synopsys/antenna_6m_1tm.tcl"
+set DBL_RULE_FILE             "${INPUT_DIR}/tech/synopsys/"
+set STREAMOUT_MAP_FILE        "${INPUT_DIR}/tech/synopsys/gds2OutLayer_twinwell.map"
+set TECH_MAP_FILE             "${INPUT_DIR}/tech/synopsys/StarRC_018MS_1833_enhanced_1P6M_5Ia_1TMa1_MIM1.0fF_cell.map"
+
+set MW_REFERENCE_LIB_DIRS "                                 
+    ${INPUT_DIR}/mdb/scc018ug.mdb
+"
+set TLUPLUS(tt_0p9v_25c)                                    "${INPUT_DIR}/tech/synopsys/StarRC_018MS_1833_enhanced_1P6M_5Ia_1TMa1_MIM1.0fF_TYP.tluplus"
+set TLUPLUS(ss_0p81v_125c)                                  "${INPUT_DIR}/tech/synopsys/StarRC_018MS_1833_enhanced_1P6M_5Ia_1TMa1_MIM1.0fF_CMAX.tluplus"
+set TLUPLUS(ff_v0p99_0c)                                  "${INPUT_DIR}/tech/synopsys/StarRC_018MS_1833_enhanced_1P6M_5Ia_1TMa1_MIM1.0fF_CMIN.tluplus"
+
+
+set MW_REFERENCE_LIB_DIRS "
+    ${INPUT_DIR}/mdb/STD/scc018ug_hd_rvt \
+    ${INPUT_DIR}/mdb/IO/SP018RP_V1p0_6MT \
+    /home/chase/wa/project/hust_2024_06_tape/pr/Mux_104MUX4/Mux_104MUX4.mdb \
+    /home/chase/wa/project/hust_2024_06_tape/pr/DPRAM/DPRAM.mdb \
+"
+
+set TECH_LEF                  "${INPUT_DIR}/input/lef/sc7_tech.lef.new"
+set STD_LEF "                                               
+    ${INPUT_DIR}/lef/-1
+"
+set MACRO_LEF ""
+set BLOCK_LEF ""
+
+#----------------------------------------
+#----------------------------------------
+#----------------------------------------
+#----------------------------------------
+## Timing Margin
+#----------------------------------------
+#index_1 ("0.0015, 0.0076, 0.0197, 0.0439, 0.0923, 0.1891, 0.3827");
+set MaxTran(tt_0p9v_25c)                                    "0.2"
+#index_1 ("0.0019, 0.0084, 0.0214, 0.0473, 0.0992, 0.203, 0.4105");
+set MaxTran(ss_0p81v_125c)                                  "0.2"
+#index_1 ("0.0013, 0.0074, 0.0195, 0.0437, 0.0921, 0.189, 0.3827");
+set MaxTran(ff_v0p99_0c)                                    "0.2"
+
+set ClkMaxTran(tt_0p9v_25c)                                 "0.2"
+set ClkMaxTran(ss_0p81v_125c)                               "0.2"
+set ClkMaxTran(ff_v0p99_0c)                                 "0.2"
+
+set ClkDerateEarly(tt_0p9v_25c)                             "1.0"
+set ClkDerateEarly(ss_0p81v_125c)                           "0.9"
+set ClkDerateEarly(ff_v0p99_0c)                           "0.97"
+
+set ClkDerateLate(tt_0p9v_25c)                              "1.0"
+set ClkDerateLate(ss_0p81v_125c)                            "1.03"
+set ClkDerateLate(ff_v0p99_0c)                            "1.1"
+
+set DataDerateEarly(tt_0p9v_25c)                            "1.0"
+set DataDerateEarly(ss_0p81v_125c)                          "0.9"
+set DataDerateEarly(ff_v0p99_0c)                          "0.97"
+
+set DataDerateLate(tt_0p9v_25c)                             "1.0"
+set DataDerateLate(ss_0p81v_125c)                           "1.03"
+set DataDerateLate(ff_v0p99_0c)                           "1.1"
+
+set DMSAScenario "
+    func_tt_0p9v_25c func_ss_0p81v_125c func_ff_v0p99_0c
+"
+#----------------------------------------
+
+set MaxFanout "36"
+set ClkMaxFanout  "36"
+set ClkUncertaintySetup "0.2"
+set ClkUncertaintyHold "0.20"
+set GatingSetupMargin "0.2"
+set GatingHoldMargin "0.20"
+
+## ------------------------------
+## Design Variable
+## ------------------------------
+set SYN_NUM_CORES 8
+set FM_NUM_CORES  4
+set ICC_NUM_CORES  4
+set SYNTHESIS_DIR "/home/admin/eda/synopsys/13.syn_vM-2016.12-SP5-5"
+
+set MW_DESIGN_LIBRARY   "asic_top.mdb"
+set MIN_ROUTING_LAYER   "METAL1"
+set MAX_ROUTING_LAYER   "METAL4"
+
+#set rtl_dir "/home/chase/wa/project/hust_2024_06_tape/0.incoming/0121/post_simulation_ssadc_fifo_2048"
+set rtl_dir "/home/chase/wa/project/hust_2024_06_tape/0.incoming/0207"
+set RTL_SOURCE_FILES " \
+${rtl_dir}/spi_slave_final.v \
+${rtl_dir}/Rst_sync.v \
+${rtl_dir}/ASFIFO.v \
+${rtl_dir}/top_SSADC.v \
+${rtl_dir}/top.v \
+${rtl_dir}/SWIR_Config.v \
+${rtl_dir}/TOP_2048X2048_FINAL.v \
+${rtl_dir}/top_col_digital_final.v \
+${rtl_dir}/col_digital_final.v \
+${rtl_dir}/row_digital_final.v \
+${rtl_dir}/SSADCtiming.v \
+${rtl_dir}/asic_top.v.tie \
+${rtl_dir}/TOP_FIFO_SSADC_2048.v \
+${rtl_dir}/DFF_final.v \
+${rtl_dir}/Mux_Tree_256to1_final.v \
+"
+
+set NETLIST_FILE(SYN)   ""
+set NETLIST_FILE(STA)   "/home/chase/wa/project/hust_2024_06_tape/pr/asic_top/OUTPUT/latest/asic_top.pr.vg.gz"
+set NETLIST_FILE(LVS)   ""
+set BLOCK_NETLIST_FILES ""
+
+set SDC(SYN)            "/home/chase/wa/project/hust_2024_06_tape/indata/code/sdc/func.tcl"
+set SDC(func)           "/home/chase/wa/project/hust_2024_06_tape/indata/code/sdc/func.tcl"
+set SDC_GCA(func)       ""
+
+set SVF_FILE            ""
+set VSDC_FILE           ""
+
+set FP(SYN)             "${INPUT_DIR}/def/cherry/"
+set DEF(SYN)            "${INPUT_DIR}/def/cherry/cherry_syn.def"
+set DEF(PR)             "${INPUT_DIR}/def/cherry/cherry_pr.def"
+set DEF(STA)            "${OUTPUT_DIR}/def/cherry/cherry_sta.def"
+set BLOCK_DEF ""
+
+set dir_name "latest"
+
+set TOP_SPEF(tt_0p9v_25c)                                   "/home/chase/wa/project/hust_2024_06_tape/qrc/asic_top/rc_release/${dir_name}/asic_top_typical_25.spef.gz"
+set TOP_SPEF(ss_0p81v_125c)                                 "/home/chase/wa/project/hust_2024_06_tape/qrc/asic_top/rc_release/${dir_name}/asic_top_rcworst_T_125.spef.gz"
+set TOP_SPEF(ff_v0p99_0c)                                 "/home/chase/wa/project/hust_2024_06_tape/qrc/asic_top/rc_release/${dir_name}/asic_top_cbest_0.spef.gz"
+
+set TOP_FLAT_SPEF(tt_0p9v_25c)                              "/home/chase/wa/project/hust_2024_06_tape/qrc/asic_top/rc_release/${dir_name}/asic_top_typical_25.spef.gz"
+set TOP_FLAT_SPEF(ss_0p81v_125c)                            "/home/chase/wa/project/hust_2024_06_tape/qrc/asic_top/rc_release/${dir_name}/asic_top_rcworst_T_125.spef.gz"
+set TOP_FLAT_SPEF(ff_v0p99_0c)                            "/home/chase/wa/project/hust_2024_06_tape/qrc/asic_top/rc_release/${dir_name}/asic_top_cbest_0.spef.gz"
+
+set MUX_DIR     "/home/chase/wa/project/hust_2024_06_tape/starrc/Mux_104MUX4/rc_release/latest/"
+set DPRAM_DIR   "/home/chase/wa/project/hust_2024_06_tape/starrc/DPRAM/rc_release/latest/"
+set BLOCK_PATH_SPEF(tt_0p9v_25c)                            "Mux_104MUX4 ${MUX_DIR}Mux_104MUX4.spef.tt_25c.gz  DPRAM ${DPRAM_DIR}DPRAM.spef.tt_25c.gz"
+set BLOCK_PATH_SPEF(ss_0p81v_125c)                          "Mux_104MUX4 ${MUX_DIR}Mux_104MUX4.spef.ss_125c.gz DPRAM ${DPRAM_DIR}DPRAM.spef.ss_125c.gz"
+set BLOCK_PATH_SPEF(ff_v0p99_0c)                          "Mux_104MUX4 ${MUX_DIR}Mux_104MUX4.spef.ff_-40c.gz DPRAM ${DPRAM_DIR}DPRAM.spef.ff_-40c.gz"
+
+
+set SYN_CORNER "ss_0p81v_125c"
+
+set PR_Default_Scenario "func_ss_0p81v_125c"
+set PR_CTS_Scenario     "func_ss_0p81v_125c"
+set PR_Scenario_List    "func_ss_0p81v_125c"
+
+
